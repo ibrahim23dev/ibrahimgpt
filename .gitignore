@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Dataset
+data/raw/
+data/processed/
+
+# System
+.DS_Store
+
+# IDE
+.vscode/
